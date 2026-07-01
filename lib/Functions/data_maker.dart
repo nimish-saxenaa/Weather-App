@@ -15,7 +15,7 @@ class LocationService {
 
 class WeatherService {
   WeatherService({required this.latitude, required this.longitude});
-  final String _apikey = "d86ff8f4ddb5ec23ccf96fbeb0fdac1d";
+  final String _apikey = "***********************************";
   final double latitude;
   final double longitude;
 
@@ -77,7 +77,7 @@ class WeatherService {
 
 class GeoCodingService{
 
-  final String _apikey = "d86ff8f4ddb5ec23ccf96fbeb0fdac1d";
+  final String _apikey = "****************************";
 
   Future<dynamic> geoCoding(String cityName) async {
     final cityLink = Uri.parse(
@@ -90,6 +90,4 @@ class GeoCodingService{
     return jsonDecode(response.body);
   }
 }
-
-//"36bc3c58593ed310f432528150c952e6";
 
